@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Same as the dashboard's -bg, so there is no flash while the page loads. -->
+    <color name="page_bg">#F4F4F2</color>
+    <color name="accent">#2A6FDB</color>
+    <color name="icon_bg">#1F7A4D</color>
+</resources>
