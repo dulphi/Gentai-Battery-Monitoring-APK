@@ -23,7 +23,7 @@ It shows the **same dashboard page** as the PC version. The build packs [`../ind
 
 You need [Android Studio](https://developer.android.com/studio) (any recent version) and a phone with Android 8.0 or newer and Bluetooth LE.
 
-1. In Android Studio, choose **File → Open** and pick this `android-app` folder. Let Gradle sync; the first sync downloads Gradle 8.10.2 and the Android build tools.
+1. In Android Studio, choose **File → Open** and pick this `app` folder. Let Gradle sync; the first sync downloads Gradle 8.10.2 and the Android build tools.
 2. On the phone, turn on **Developer options → USB debugging**, then connect it by USB.
 3. Press **Run ▶**. Android Studio builds the app and installs it on the phone.
 
